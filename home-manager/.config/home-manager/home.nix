@@ -2,7 +2,7 @@
 {
   home.username = "rslindee";
   home.homeDirectory = "/home/rslindee";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   targets.genericLinux.enable = true;
 
@@ -15,7 +15,7 @@
     gh-dash
     jdk
     jq
-    luaPackages.tiktoken_core
+    luajitPackages.tiktoken_core
     lynx
     marksman
     mosquitto
